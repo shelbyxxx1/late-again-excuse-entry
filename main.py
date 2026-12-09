@@ -1,3 +1,5 @@
+"""Write a deterministic, one-line excuse to the configured output directory."""
+
 import os
 
 
